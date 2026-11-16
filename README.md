@@ -1,5 +1,7 @@
 # Arch Breaker 2 — Omarchy bar plugin
 
+![Arch Breaker 2: Daily mode, live theme switching from the Omarchy theme picker, and vs CPU](https://raw.githubusercontent.com/rseaver06-ui/arch-breaker-2/main/docs/demo.gif)
+
 The Arch Breaker 2 logo, sitting in your Omarchy bar.
 
 - **Click** it to see today's Daily best and your Endless top 5, and start Daily, Endless, or Versus with one click.

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "rseaver06-ui.arch-breaker-2",
+  "name": "Arch Breaker 2",
+  "version": "1.0.0",
+  "author": "rseaver06-ui",
+  "license": "MIT",
+  "description": "Arch Breaker 2 in your bar: see today's best and your top Endless scores, and jump straight into Daily, Endless, or Versus.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Arch Breaker 2",
+    "description": "Scores and one-click play for the Arch Breaker 2 brick breaker.",
+    "category": "Fun",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

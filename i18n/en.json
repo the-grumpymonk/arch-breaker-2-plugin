@@ -1,0 +1,19 @@
+{
+  "title": "Arch Breaker 2",
+  "todayBest": "Today's best: %1",
+  "noDailyYet": "No Daily run yet today",
+  "playDaily": "Play Daily",
+  "playDailyHelp": "Today's levels, the same for everyone",
+  "playEndless": "Play Endless",
+  "playEndlessHelp": "A random seed, as far as you can go",
+  "playVersus": "Versus",
+  "playVersusHelp": "Two players on one keyboard, or vs CPU",
+  "topScores": "Endless top 5",
+  "noScores": "No Endless scores yet",
+  "scoreMeta": "level %1 · seed %2",
+  "notInstalled": "The game isn't installed yet.",
+  "installHelp": "Sets it up in a terminal, about a minute",
+  "keysHint": "D Daily · E Endless · V Versus",
+  "installing": "Installing in the terminal window. This updates by itself when it's done.",
+  "installGame": "Install game"
+}

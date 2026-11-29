@@ -5,11 +5,11 @@
 set -euo pipefail
 
 VERSION="v2.1.0"
-REPO="https://github.com/rseaver06-ui/arch-breaker-2.git"
+REPO="https://github.com/the-grumpymonk/arch-breaker-2.git"
 SRC="${XDG_CACHE_HOME:-$HOME/.cache}/arch-breaker-2-source"
 
 pause() { echo; read -rsn1 -p "Press any key to close this window." || true; echo; }
-trap 'echo; echo "Something went wrong, so the game was not installed."; echo "Ask for help at https://github.com/rseaver06-ui/arch-breaker-2/issues"; pause' ERR
+trap 'echo; echo "Something went wrong, so the game was not installed."; echo "Ask for help at https://github.com/the-grumpymonk/arch-breaker-2/issues"; pause' ERR
 
 echo "Installing Arch Breaker 2 ($VERSION)"
 echo
